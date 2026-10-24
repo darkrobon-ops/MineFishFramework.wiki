@@ -1,31 +1,3 @@
-<html>
-<head>
-	
-	<title></title>
-	<meta name="generator" content="LibreOffice 26.8.1.1 (Windows)"/>
-	<style type="text/css">
-		@page { size: 8.5in 11in; margin: 0.79in }
-		th p { font-weight: bold; text-align: center; orphans: 0; widows: 0; background: transparent }
-		td p { orphans: 0; widows: 0; background: transparent }
-		h3 { margin-top: 0.1in; margin-bottom: 0.08in; background: transparent; page-break-after: avoid }
-		h3.western { font-family: "Liberation Sans", sans-serif; font-weight: bold; font-size: 14pt }
-		h3.cjk { font-size: 14pt; font-family: "Microsoft YaHei"; font-weight: bold }
-		h3.ctl { font-family: "Lucida Sans"; font-size: 14pt; font-weight: bold }
-		h2 { margin-top: 0.14in; margin-bottom: 0.08in; background: transparent; page-break-after: avoid }
-		h2.western { font-family: "Liberation Sans", sans-serif; font-weight: bold; font-size: 16pt }
-		h2.cjk { font-size: 16pt; font-family: "Microsoft YaHei"; font-weight: bold }
-		h2.ctl { font-family: "Lucida Sans"; font-size: 16pt; font-weight: bold }
-		pre { background: transparent }
-		pre.western { font-family: "Liberation Mono", monospace; font-size: 10pt }
-		pre.cjk { font-size: 10pt; font-family: "NSimSun", monospace }
-		pre.ctl { font-family: "Liberation Mono", monospace; font-size: 10pt }
-		h1 { margin-bottom: 0.08in; background: transparent; page-break-after: avoid }
-		h1.western { font-family: "Liberation Sans", sans-serif; font-weight: bold; font-size: 18pt }
-		h1.cjk { font-size: 18pt; font-family: "Microsoft YaHei"; font-weight: bold }
-		h1.ctl { font-family: "Lucida Sans"; font-size: 18pt; font-weight: bold }
-		p { line-height: 115%; margin-bottom: 0.1in; background: transparent }
-	</style>
-</head>
 <body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><h1 class="western">
 Content pack author guide</h1>
 <p>Use <font face="Liberation Mono, monospace">EditData</font> on
